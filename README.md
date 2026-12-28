@@ -1,8 +1,8 @@
-<h1 align="center">Hola, soy Iago</h1>
+<h1 align="center">Hi, I'm Iago</h1>
 
 <p align="center">
-  <b>Desarrollador backend y cloud en formación</b> · Las Palmas de Gran Canaria, España<br>
-  Estudiante de DAM · AWS Cloud Practitioner
+  <b>Backend &amp; cloud developer in training</b> · Las Palmas de Gran Canaria, Spain<br>
+  Multiplatform Application Development (DAM) student · AWS Cloud Practitioner
 </p>
 
 <p align="center">
@@ -12,29 +12,31 @@
 
 ---
 
-## Sobre mí
+## About me
 
-Estudio Desarrollo de Aplicaciones Multiplataforma y me estoy especializando en backend y cloud: Java, arquitecturas serverless y servicios de AWS. Hice prácticas como programador full stack en Qraneos (mayo - junio de 2026), donde desarrollé una aplicación de control de asistencia con autenticación Microsoft OAuth usando TypeScript, Prisma y Vite. Antes trabajé en remoto como probador de software en Lionbridge (2024 - 2025).
+I'm studying Multiplatform Application Development and specialising in backend and cloud: Java, serverless architectures and AWS services. I did an internship as a full stack developer at Qraneos (May - June 2026), where I built an attendance-tracking app with Microsoft OAuth authentication using TypeScript, Prisma and Vite. Before that I worked remotely as a software tester at Lionbridge (2024 - 2025).
 
-Fuera de las clases construyo proyectos propios para aprender haciendo: aplicaciones web, una extensión de navegador y juegos.
+Outside class I build my own projects to learn by doing: web apps, a browser extension, a Windows app and a few games.
 
-## Proyectos
+## Projects
 
-| Proyecto | Qué es | Tecnologías |
+| Project | What it is | Tech |
 |---|---|---|
-| [**MoneyTrack**](https://github.com/iagoesteevezz/moneytrack-showcase) | App web de finanzas personales con panel de gastos, presupuestos, objetivos, inversiones y análisis automático con IA | TypeScript, React |
-| [**Rocketdle**](https://github.com/iagoesteevezz/rocketdle) | Juego web diario de adivinanzas de Rocket League, con pistas para descubrir el objeto del día | TypeScript, React, Vite |
-| [**Letterboxd Hours Extension**](https://github.com/iagoesteevezz/letterboxd-hours-extension) | Extensión que calcula el tiempo total de películas vistas en tu perfil de Letterboxd | TypeScript, Manifest V3 |
-| [**FuelTracker**](https://github.com/iagoesteevezz/fueltracker-app) | App web para registrar repostajes, ver el gasto y el consumo del coche y comparar precios de combustible en España | TypeScript, Express, PostgreSQL, Vite |
-| [**Longsaw**](https://github.com/iagoesteevezz/longsaw) | Estadísticas y tarjetas visuales de tus chats de WhatsApp, gratis y procesadas en el navegador, sin subir nada a ningún servidor | TypeScript, React |
-| [**Arrow Puzzle**](https://github.com/iagoesteevezz/arrow-puzzle-game) | Puzle web procedural con partidas guardadas en local o sincronizadas en la nube | JavaScript, Supabase, GSAP |
-| [**LocaList**](https://github.com/iagoesteevezz/LocalList) | Listas de la compra organizadas simulando pasillos de supermercado en 3D, con base de datos en la nube | JavaScript |
+| [**ToysRust**](https://github.com/iagoesteevezz/toysRust) | Rust alternative to Microsoft PowerToys: the same 37 Windows utilities, settings files and shortcuts in one process that uses a fraction of the memory (3.6 MB with 15 utilities on, against 255 MB for PowerToys in my own test) | Rust, Windows |
+| [**MoneyTrack**](https://github.com/iagoesteevezz/moneytrack-showcase) | Personal finance web app with an expenses dashboard, budgets, goals, investments and automatic AI analysis | TypeScript, React |
+| [**Rocketdle**](https://github.com/iagoesteevezz/rocketdle) | Daily Rocket League guessing game, with clues to work out the item of the day | TypeScript, React, Vite |
+| [**Letterboxd Hours Extension**](https://github.com/iagoesteevezz/letterboxd-hours-extension) | Browser extension that adds up the total time of the films you've watched on your Letterboxd profile | TypeScript, Manifest V3 |
+| [**FuelTracker**](https://github.com/iagoesteevezz/fueltracker-app) | Web app to log refuels, see your car's spend and consumption and compare fuel prices in Spain | TypeScript, Express, PostgreSQL, Vite |
+| [**Longsaw**](https://github.com/iagoesteevezz/longsaw) | Stats and visual cards for your WhatsApp chats, free and processed in the browser, with nothing uploaded to any server | TypeScript, React |
+| [**Arrow Puzzle**](https://github.com/iagoesteevezz/arrow-puzzle-game) | Procedural web puzzle with games saved locally or synced to the cloud | JavaScript, Supabase, GSAP |
+| [**LocaList**](https://github.com/iagoesteevezz/LocalList) | Shopping lists organised as 3D supermarket aisles, backed by a cloud database | JavaScript |
 
 ## Stack
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -43,15 +45,15 @@ Fuera de las clases construyo proyectos propios para aprender haciendo: aplicaci
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 
-## Certificaciones e idiomas
+## Certifications and languages
 
-- AWS Cloud Practitioner (mayo 2026)
-- AWS Serverless Developer, insignia digital de AWS (junio 2026)
-- Inglés B2 (Cambridge First) · Alemán B1 (Goethe-Zertifikat) · Español nativo
+- AWS Cloud Practitioner (May 2026)
+- AWS Serverless Developer, AWS digital badge (June 2026)
+- English B2 (Cambridge First) · German B1 (Goethe-Zertifikat) · Spanish native
 
-## Contacto
+## Contact
 
-Escríbeme por [LinkedIn](https://www.linkedin.com/in/iagoestevez) o visita [iagoestevez.com](https://iagoestevez.com).
+Reach me on [LinkedIn](https://www.linkedin.com/in/iagoestevez) or visit [iagoestevez.com](https://iagoestevez.com).
 
 ##
 <p align="center">
