@@ -31,6 +31,10 @@ Outside class I build my own projects to learn by doing: web apps, a browser ext
 | [**Arrow Puzzle**](https://github.com/iagoesteevezz/arrow-puzzle-game) | Procedural web puzzle with games saved locally or synced to the cloud | JavaScript, Supabase, GSAP |
 | [**LocaList**](https://github.com/iagoesteevezz/LocalList) | Shopping lists organised as 3D supermarket aisles, backed by a cloud database | JavaScript |
 
+<p align="center">
+  <a href="https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3Aiagoesteevezz"><img src="https://rustyard.store/crew/deckhand.svg" alt="Rustyard crew: Deckhand"></a>
+</p>
+
 ## Stack
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
