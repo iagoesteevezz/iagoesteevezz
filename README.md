@@ -22,7 +22,7 @@ Outside class I build my own projects to learn by doing: web apps, a browser ext
 
 | Project | What it is | Tech |
 |---|---|---|
-| [**ToysRust**](https://github.com/iagoesteevezz/toysRust) | Rust alternative to Microsoft PowerToys: the same 42 Windows utilities, settings files and shortcuts in one process that uses a fraction of the memory (3.6 MB with 15 utilities on, against 255 MB for PowerToys in my own test) | Rust, Windows |
+| [**ToysRust**](https://github.com/iagoesteevezz/toysRust) | Rust alternative to Microsoft PowerToys: the same 37 Windows utilities plus more of its own, settings files and shortcuts in one process that uses a fraction of the memory (3.6 MB with 15 utilities on, against 255 MB for PowerToys in my own test) | Rust, Windows |
 | [**MoneyTrack**](https://github.com/iagoesteevezz/moneytrack-showcase) | Personal finance web app with an expenses dashboard, budgets, goals, investments and automatic AI analysis | TypeScript, React |
 | [**Rocketdle**](https://github.com/iagoesteevezz/rocketdle) | Daily Rocket League guessing game, with clues to work out the item of the day | TypeScript, React, Vite |
 | [**Letterboxd Hours Extension**](https://github.com/iagoesteevezz/letterboxd-hours-extension) | Browser extension that adds up the total time of the films you've watched on your Letterboxd profile | TypeScript, Manifest V3 |
