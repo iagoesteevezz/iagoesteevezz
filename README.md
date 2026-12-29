@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Iago</h1>
+<h1 align="center"><img src="banner.svg" width="100%" alt="Iago Estévez. Backend, cloud and whatever I feel like building."></h1>
 
 <p align="center">
   <b>Backend &amp; cloud developer in training</b> · Las Palmas de Gran Canaria, Spain<br>
@@ -37,17 +37,7 @@ Outside class I build my own projects to learn by doing: web apps, a browser ext
 
 ## Stack
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
+<p align="center"><img src="stack.svg" width="100%" alt="Java, Spring Boot, AWS, Rust, TypeScript, React, Python, SQL, Prisma, Vite, Supabase"></p>
 
 ## Certifications and languages
 
