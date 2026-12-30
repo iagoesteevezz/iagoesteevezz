@@ -45,10 +45,6 @@ Outside class I build my own projects to learn by doing: web apps, a browser ext
 - AWS Serverless Developer, AWS digital badge (June 2026)
 - English B2 (Cambridge First) · German B1 (Goethe-Zertifikat) · Spanish native
 
-## Contact
-
-Reach me on [LinkedIn](https://www.linkedin.com/in/iagoestevez) or visit [iagoestevez.com](https://iagoestevez.com).
-
 ##
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=iagoesteevezz&theme=tokyonight&hide_border=false" alt="GitHub Streak" />
