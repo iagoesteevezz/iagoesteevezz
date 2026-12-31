@@ -1,8 +1,8 @@
 <h1 align="center"><img src="banner.svg" width="100%" alt="Iago Estévez. Backend, cloud and whatever I feel like building."></h1>
 
 <p align="center">
-  <a href="https://iagoestevez.com"><img src="web.svg" width="140" alt="Website"></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/iagoestevez"><img src="linkedin.svg" width="140" alt="LinkedIn"></a>
+  <a href="https://iagoestevez.com"><img src="https://img.shields.io/badge/Website-f2742e?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iMTIiIHJ4PSI0LjMwMCIgcnk9IjEwIi8%2BPHBhdGggZD0iTTMgOC41MDBoMThNMyAxNS41MDBoMTgiLz48L3N2Zz4%3D" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/iagoestevez"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjMgMyAxOCAxOCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjggMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyOHptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR6Ii8%2BPC9zdmc%2B" alt="LinkedIn"></a>
 </p>
 
 ## ToysRust
