@@ -1,8 +1,8 @@
 <h1 align="center"><img src="banner.svg" width="100%" alt="Iago Estévez. Backend, cloud and whatever I feel like building."></h1>
 
 <p align="center">
-  <a href="https://iagoestevez.com"><img src="web.svg" width="44" alt="Website"></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/iagoestevez"><img src="linkedin.svg" width="44" alt="LinkedIn"></a>
+  <a href="https://iagoestevez.com"><img src="web.svg" width="140" alt="Website"></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/iagoestevez"><img src="linkedin.svg" width="140" alt="LinkedIn"></a>
 </p>
 
 ## ToysRust
