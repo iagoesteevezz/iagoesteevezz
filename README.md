@@ -21,7 +21,7 @@
 
 I contribute to [Rustyard](https://github.com/rustyardorg/rustyard), the app store for Rust software.
 
-<a href="https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3Aiagoesteevezz"><img src="https://rustyard.store/crew/rigger.svg" alt="Rustyard crew: Rigger"></a>
+<a href="https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3Aiagoesteevezz"><img src="https://rustyard.store/crew/crane-operator.svg" alt="Rustyard crew: Crane operator"></a>
 
 ## Stack
 
